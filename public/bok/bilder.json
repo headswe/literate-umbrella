@@ -207,6 +207,70 @@
    "storlek": "1024x1024",
    "bildtext": "Kaplan Varro",
    "prompt": "Head-and-shoulders character portrait, same framing as the other portraits in the book, dark atmospheric background. A warrior-priest in pitch-black power armor, his helmet a skull-faced mask of polished bone-white ceramite with dark eye lenses. He holds a crozius arcanum, a winged sacred mace. The only blue on him is the chapter emblem on one shoulder pad. Candlelit chapel, stern and contemplative."
+  },
+  {
+   "id": "k4-valvet",
+   "plats": "kapitel",
+   "kapitel": 4,
+   "efter": "Valvet var större än något",
+   "bildtext": "De sovandes salar: tiotusentals krigare i sina nischer.",
+   "prompt": "An immense underground vault, walls about a kilometer apart lined with niches row on row and floor on floor rising into darkness and falling into green mist below. In every niche stands an identical skeletal warrior of dull grey metal holding a long rifle with a blade beneath the barrel across its chest, eye sockets glowing faintest green. A narrow black stone bridge crosses the abyss with a thin line of light along its middle; tiny figures of five blue-armored giants, a robed priest and red-cloaked cyborg soldiers walk on it."
+  },
+  {
+   "id": "k4-emelia",
+   "plats": "kapitel",
+   "kapitel": 4,
+   "efter": "En av dem kom fram till honom.",
+   "bildtext": "Emelia trycker sitt renhetssigill mot Ivars bröstplåt.",
+   "prompt": "Night on a mountain road. A column of warrior nuns in black power armor with red cloaks and hoods stands in a line holding bolters and torches. A young woman among them, with a scar across one cheek and dark hair under her hood, presses a purity seal of red wax with a strip of parchment onto the breastplate of a towering blue-armored super-soldier. In the valley behind, a burned enemy camp still glows. Quiet, solemn mood."
+  },
+  {
+   "id": "k4-bartolomeus",
+   "plats": "kapitel",
+   "kapitel": 4,
+   "efter": "Han stod framför en nisch som låg närmare",
+   "bildtext": "”Hej igen, Bartolomeus.”",
+   "prompt": "Close view on a black stone bridge: a tall thin elderly tech-priest in a patched red robe, half his face human and half brass lenses, leans toward one skeletal metal warrior standing in a niche right beside the bridge, its chest plate marked with a small crescent-shaped scratch. One of his spider-like mechanical arms reaches toward it, stopping a few centimeters away. Rows of identical dormant warriors behind, faint green glow."
+  },
+  {
+   "id": "k4-tomma",
+   "plats": "kapitel",
+   "kapitel": 4,
+   "efter": "De tomma nischerna bildade ett mönster.",
+   "bildtext": "De tomma nischerna blir fler ju närmare öppningen de kommer.",
+   "prompt": "Along the walls of a vast necron vault, niches that held metal warriors become emptier and emptier toward a tall arched opening at the end of the bridge, from which strong green light floods out; the last hundred meters show only rows of empty holes. The tall robed tech-priest holds up a brass birdcage with a singing yellow canary toward the light. Blue-armored warriors raise their weapons; one flamer has its pilot flame lit."
+  },
+  {
+   "id": "k5-hallen",
+   "plats": "kapitel",
+   "kapitel": 5,
+   "efter": "Det var det första Ivar förstod",
+   "bildtext": "Mönstringshallen: tjugotvåtusen krigare i led framför en tom tron.",
+   "prompt": "A long low hall with pillars thick as giant war machine legs, its floor filled with perfect ranks of skeletal metal warriors, a hundred wide and more deep than the eye can see, all facing the same way toward a raised platform of green glass at the far end where an empty throne stands. Their eyes glow faintly. Along the right wall a five-meter gap where a small group of blue-armored giants, a robed priest and red-cloaked soldiers walks."
+  },
+  {
+   "id": "k5-valnaderna",
+   "plats": "kapitel",
+   "kapitel": 5,
+   "efter": "De var längre än Ivar hade trott.",
+   "bildtext": "Canoptek-vålnaderna kommer ut ur väggen.",
+   "prompt": "Three serpentine machine wraiths of segmented silver metal, three to four meters long like an animated spine, narrow skull heads with a single green eye, many long thin arms ending in razor claws, sliding half-translucent out of a black stone wall covered in glyphs as if out of dark water. Blue-armored warriors stand back to back in a ring around a robed priest with a birdcage; red-cloaked cyborg soldiers aim radium carbines. Green light, sparks."
+  },
+  {
+   "id": "k5-castor",
+   "plats": "kapitel",
+   "kapitel": 5,
+   "efter": "Castor gick över gränsen.",
+   "bildtext": "Castor överladdar plasmageväret.",
+   "prompt": "A blue-armored super-soldier throws himself between a younger battle-brother and a serpentine silver machine wraith, ramming the muzzle of a plasma gun into its chest; the coils blaze white and a blinding star-like flash of blue-white plasma erupts, lighting the ranks of dormant metal warriors behind in harsh silhouette. Dramatic, heroic, no gore."
+  },
+  {
+   "id": "k5-vaknar",
+   "plats": "kapitel",
+   "kapitel": 5,
+   "efter": "Fler huvuden vred sig.",
+   "bildtext": "Leden vaknar.",
+   "prompt": "In a vast hall of countless ranks of skeletal metal warriors, a wave of bright green light spreads outward through the ranks like fire through dry grass; nearby warriors have turned their skull heads toward the viewer with glowing green eyes. In the foreground a small group of blue-armored giants and a robed priest run for a narrow side passage in the wall, one armored warrior running last with his bolter raised. A heavy servitor carries a fallen armored body over its shoulders."
   }
  ]
 }
