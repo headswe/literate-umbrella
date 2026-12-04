@@ -271,6 +271,38 @@
    "efter": "Fler huvuden vred sig.",
    "bildtext": "Leden vaknar.",
    "prompt": "In a vast hall of countless ranks of skeletal metal warriors, a wave of bright green light spreads outward through the ranks like fire through dry grass; nearby warriors have turned their skull heads toward the viewer with glowing green eyes. In the foreground a small group of blue-armored giants and a robed priest run for a narrow side passage in the wall, one armored warrior running last with his bolter raised. A heavy servitor carries a fallen armored body over its shoulders."
+  },
+  {
+   "id": "k6-sidogangen",
+   "plats": "kapitel",
+   "kapitel": 6,
+   "efter": "Sidogångarna var smalare än allt annat",
+   "bildtext": "Sidogångarna.",
+   "prompt": "A cramped, low black-stone tunnel inside an ancient alien tomb, walls covered in glowing faint green circular glyphs. A single-file column of huge blue-armored super-soldiers squeezes through, shoulder pads scraping the walls, helmet lamps casting beams ahead. Behind them a hunched cybernetic servitor bends forward under the weight of a fallen armored body on its shoulders. A red-robed tech-priest with mechanical limbs leads, touching the wall glyphs with metal fingers."
+  },
+  {
+   "id": "k6-labyrinten",
+   "plats": "kapitel",
+   "kapitel": 6,
+   "efter": "– Tecknen ändras inte, sa han.",
+   "bildtext": "Tecknen pekar mot orreryn.",
+   "prompt": "Inside a disorienting labyrinth of smooth black stone walls that seem to bend impossibly and shift, a red-robed tech-priest with one human eye and one cluster of rotating lenses points at a carved glyph: a ring with a line through it and a short slanted stroke beneath. A blue-armored super-soldier sergeant in a helmet with a lamp leans in to look. The corridor behind them stretches straight into darkness where a junction used to be. Eerie, uncanny geometry."
+  },
+  {
+   "id": "k6-orreryn",
+   "plats": "kapitel",
+   "kapitel": 6,
+   "efter": "Tusentals små metalliska slag",
+   "bildtext": "Orreryn.",
+   "prompt": "Seen from a dark round doorway: a cathedral-high circular vault flooded with warm golden light, and at its center a colossal ancient alien orrery of nested rings of gold and black metal slowly turning at different angles, with forty-seven small glowing orbs of light fixed to them like stars. In the foreground, silhouetted, a red-robed tech-priest stands perfectly still in awe, with a blue-armored giant beside him. Sense of immense age and ticking clockwork."
+  },
+  {
+   "id": "k6-vaggen",
+   "plats": "kapitel",
+   "kapitel": 6,
+   "efter": "Pallas kastade sig framåt.",
+   "bildtext": "Väggen sluter sig.",
+   "prompt": "In a black stone labyrinth lit from one side by golden light, a wall of smooth black stone rises out of the flowing floor and seals shut, separating a group. A veteran blue-armored super-soldier lunges forward too late, his gauntleted palm pressed against the now-closed seamless wall. Beside him a blue-armored sergeant turns back and a red-robed tech-priest stands in the golden glow of a round doorway. Tense, dramatic, isolation."
   }
  ]
 }
