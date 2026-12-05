@@ -303,6 +303,38 @@
    "efter": "Pallas kastade sig framåt.",
    "bildtext": "Väggen sluter sig.",
    "prompt": "In a black stone labyrinth lit from one side by golden light, a wall of smooth black stone rises out of the flowing floor and seals shut, separating a group. A veteran blue-armored super-soldier lunges forward too late, his gauntleted palm pressed against the now-closed seamless wall. Beside him a blue-armored sergeant turns back and a red-robed tech-priest stands in the golden glow of a round doorway. Tense, dramatic, isolation."
+  },
+  {
+   "id": "k7-nekhret",
+   "plats": "kapitel",
+   "kapitel": 7,
+   "efter": "Gestalten tog ett steg framåt",
+   "bildtext": "Nekhret, den som håller visarna.",
+   "prompt": "In a vast golden-walled chamber around a colossal turning orrery of nested gold and black rings with glowing orbs, a tall, staff-thin skeletal metal alien priest about three meters tall steps out of the shadows. It wears a cloak made of hovering glass shards that refuse to fall, a golden collar, glowing golden eyes in a long narrow skull, and holds a staff topped with an hourglass where something flows upward. Around its neck hang chains of small metal cybernetic implants, one glowing faint blue. In the foreground, a blue-armored super-soldier sergeant, a veteran with a flamer, and a red-robed tech-priest face it."
+  },
+  {
+   "id": "k7-spindeln",
+   "plats": "kapitel",
+   "kapitel": 7,
+   "efter": "Gången framför dem öppnade sig mot ett rum.",
+   "bildtext": "Canoptek-spindeln.",
+   "prompt": "A low square stone chamber in an alien tomb. In its center a huge six-legged spider-like machine the size of a tank, its body a sphere of black metal with pulsing green light, assembling small metal scarab beetles. Hundreds of motionless scarabs with glowing green eyes surround it. At the chamber's entrance, seen from behind, a young blue-armored super-soldier raises his hand to halt a column of red-robed cybernetic soldiers with masked faces and another armored warrior holding a scanner. Ominous, tense."
+  },
+  {
+   "id": "k7-bytet",
+   "plats": "kapitel",
+   "kapitel": 7,
+   "efter": "Nekhret lyfte sin lediga hand.",
+   "bildtext": "Nekhret erbjuder ett byte.",
+   "prompt": "Close dramatic scene in golden light: a tall skeletal metal alien priest with glowing golden eyes reaches its long needle-tipped fingers toward the temple of an old red-robed tech-priest, stopping a centimeter from where flesh meets metal. The tech-priest has one wide-open human eye full of temptation and one cluster of mechanical lenses. Beside them a blue-armored super-soldier sergeant raises his bolter. Behind, nested rings of a giant golden orrery turn."
+  },
+  {
+   "id": "k7-herren",
+   "plats": "kapitel",
+   "kapitel": 7,
+   "efter": "Nekhret vände sig om, bort från dem",
+   "bildtext": "Min herre har vaknat.",
+   "prompt": "A tall thin skeletal metal alien priest in a cloak of floating glass shards turns away toward a newly opened dark doorway in a golden wall, from which a cold green light spills. The great golden orrery behind has slowed; dust falls from the shaking ceiling. A blue-armored super-soldier sergeant, a veteran with a flamer and a red-robed tech-priest stand braced in the foreground. Foreboding, the sense of something enormous waking deep below."
   }
  ]
 }
