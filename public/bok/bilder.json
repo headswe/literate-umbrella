@@ -335,6 +335,38 @@
    "efter": "Nekhret vände sig om, bort från dem",
    "bildtext": "Min herre har vaknat.",
    "prompt": "A tall thin skeletal metal alien priest in a cloak of floating glass shards turns away toward a newly opened dark doorway in a golden wall, from which a cold green light spills. The great golden orrery behind has slowed; dust falls from the shaking ceiling. A blue-armored super-soldier sergeant, a veteran with a flamer and a red-robed tech-priest stand braced in the foreground. Foreboding, the sense of something enormous waking deep below."
+  },
+  {
+   "id": "k8-relieferna",
+   "plats": "kapitel",
+   "kapitel": 8,
+   "efter": "Gången bakom orrerykammaren",
+   "bildtext": "De var levande en gång.",
+   "prompt": "A short straight corridor of golden metal covered in ancient alien bas-reliefs: slender, bent humanoid figures of flesh with long heads and large dark eyes, wearing crowns, kneeling before a huge burning sun; further along rows of them lie on biers, then reach toward an empty blank space in the metal; the last relief shows them as skeletal metal beings. A tall thin skeletal alien priest in a cloak of floating glass shards walks ahead; a red-robed tech-priest and two blue-armored super-soldiers follow, looking at the walls."
+  },
+  {
+   "id": "k8-lychgardet",
+   "plats": "kapitel",
+   "kapitel": 8,
+   "efter": "De var tolv, sex på varje sida",
+   "bildtext": "Lychgardet.",
+   "prompt": "A dark silent throne hall: black polished floor, high niches along the walls with skeletal metal lords seated on thrones, most empty. At the far end a staircase of green glass rises to a throne. Along the stairs stand twelve tall heavily armored skeletal metal bodyguards with gold collars and glyph-etched breastplates, ten holding long scythes with thin grey-green blades, two with swords and round shimmering energy shields. The nearest one turns its glowing-eyed skull to follow a blue-armored super-soldier passing by. Tiny green lights drift like stars in the darkness of the ceiling."
+  },
+  {
+   "id": "k8-sethrakh",
+   "plats": "kapitel",
+   "kapitel": 8,
+   "efter": "Han var större än lychgardet.",
+   "bildtext": "Sethrakh, han som väntar.",
+   "prompt": "Low-angle view up a staircase of green glass to a towering skeletal metal alien overlord on a throne, armor more gold than metal, a tall narrow crown with a golden glyph, a slowly moving cloak, a staff of metal and light across his knees, a fist-sized orb of pulsing green light at his belt. His eyes glow cold, clear white. Rows of scythe-bearing armored bodyguards line the stairs. At the bottom, small in comparison, a blue-armored super-soldier sergeant stands upright, unbowed, beside a red-robed tech-priest holding a birdcage. Majestic, ancient, menacing."
+  },
+  {
+   "id": "k8-lien",
+   "plats": "kapitel",
+   "kapitel": 8,
+   "efter": "Ivar tog ett steg fram. Han ställde sig mellan",
+   "bildtext": "Varje lie lyftes.",
+   "prompt": "In a dark throne hall lit by cold white light from a skeletal golden overlord's eyes atop a green glass staircase, a blue-armored super-soldier sergeant steps between an old red-robed tech-priest holding a birdcage with a canary and two armored skeletal bodyguards with glowing round shields. All along the staircase twelve scythe blades rise at once. A veteran warrior with a flamer, its blue pilot flame lit, stands behind. In the side niches a seated metal lord lifts its head, green eyes flickering awake. Tense standoff."
   }
  ]
 }

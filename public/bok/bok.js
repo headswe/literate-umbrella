@@ -66,6 +66,36 @@ const el = (tag, attrs = {}, ...barn) => {
   n.append(...barn.flat().filter((b) => b != null));
   return n;
 };
+
+// A paragraph is kept as words, each a list of [text, italic] pieces, so that *…* italics
+// survive when a paragraph is split over two pages.
+function ordAv(text) {
+  const ord = [];
+  let kursiv = false, nytt = true;
+  text.split('*').forEach((del, j) => {
+    if (j > 0) kursiv = !kursiv;
+    del.split(' ').forEach((bit, n) => {
+      if (n > 0) nytt = true;
+      if (!bit) return;
+      if (nytt || !ord.length) ord.push([]);
+      ord[ord.length - 1].push([bit, kursiv]);
+      nytt = false;
+    });
+  });
+  return ord;
+}
+function skriv(node, ord) {
+  node.ord ??= ord;
+  node.textContent = '';
+  let sist = null;
+  ord.forEach((w, n) => w.forEach(([t, kursiv], m) => {
+    const text = (n > 0 && m === 0 ? ' ' : '') + t;
+    const ar = sist && (sist.nodeName === 'EM') === kursiv;
+    if (ar) sist.nodeType === 3 ? sist.appendData(text) : sist.append(text);
+    else node.append(sist = kursiv ? el('em', {}, text) : document.createTextNode(text));
+  }));
+}
+
 const ROMERSKA = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 const ORD = ['noll', 'ett', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio', 'tio', 'elva', 'tolv'];
 const bildSrc = (b) => `bilder/${b.id}.jpg`;
@@ -156,22 +186,23 @@ function paginera(behall) {
     const ensam = kropp.childElementCount === 1;
     if (node.tagName === 'FIGURE' && !ensam) { node.remove(); vantande.push(node); return; }
     if (delbar) {
-      const ord = node.textContent.split(' ');
+      const ord = node.ord || ordAv(node.textContent);
       let lo = 0, hi = ord.length - 1;
       while (lo < hi) {
         const m = Math.ceil((lo + hi) / 2);
-        node.textContent = ord.slice(0, m).join(' ');
+        skriv(node, ord.slice(0, m));
         if (ryms()) lo = m; else hi = m - 1;
       }
       if (lo > 0) {
-        node.textContent = ord.slice(0, lo).join(' ');
+        skriv(node, ord.slice(0, lo));
         node.classList.add('delad');
-        const rest = el('p', { class: 'fortsatt' }, ord.slice(lo).join(' '));
+        const rest = el('p', { class: 'fortsatt' });
+        skriv(rest, ord.slice(lo));
         ny();
         lagg(rest, true);
         return;
       }
-      node.textContent = ord.join(' ');
+      skriv(node, ord);
     }
     if (ensam) return; // taller than a whole page: let it be cut
     node.remove();
@@ -254,7 +285,9 @@ function paginera(behall) {
     k.stycken.forEach((s, i) => {
       const replik = s.startsWith('–');
       const klass = i === 0 ? 'forsta' : replik ? 'replik' : s.length < 60 ? 'kort' : undefined;
-      lagg(block(`k${k.nummer}-${i}`, el('p', { class: klass }, s)), true);
+      const p = el('p', { class: klass });
+      skriv(p, ordAv(s));
+      lagg(block(`k${k.nummer}-${i}`, p), true);
       for (const b of figurer.filter((f) => s.startsWith(f.efter))) {
         lagg(el('figure', { class: 'illustration' }, bild(b, { loading: 'lazy' }), el('figcaption', {}, b.bildtext)));
       }

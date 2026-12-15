@@ -11,9 +11,16 @@ doc, _ = json.JSONDecoder().raw_decode(raw)
 x = doc["data"]["xml"]
 x = re.sub(r"<paragraph[^>]*heading='(\d)'[^>]*>", lambda m: "\n" + "#" * int(m.group(1)) + " ", x)
 x = re.sub(r"</paragraph>|<paragraph[^>]*>", "\n", x)
+# Keep italics as *…* (Necron speech, ship names, prayers); runs split across <text> nodes are joined.
+x = x.replace("<italic>", "\x01").replace("</italic>", "\x02")
 x = re.sub(r"<[^>]+>", "", x)
+x = x.replace("\x02\x01", "")
+x = re.sub(r"\x01(\s+)", "\\1\x01", x)
+x = re.sub(r"(\s+)\x02", "\x02\\1", x)
+x = x.replace("\x01\x02", "").replace("\x01", "*").replace("\x02", "*")
 lines = [l.strip() for l in html.unescape(x).split("\n")]
 lines = [l for l in lines if l and l not in ("-", "·")]
+plain = lambda l: l.replace("*", "")
 
 
 def section(start):
@@ -21,7 +28,7 @@ def section(start):
     for l in lines[lines.index(start) + 1:]:
         if l.startswith("#"):
             break
-        out.append(l)
+        out.append(l if start.startswith("## Kapitel") else plain(l))
     return out
 
 
@@ -43,13 +50,13 @@ for l in lines:
     body = section(l)
     kapitel.append({
         "nummer": int(m.group(1)),
-        "titel": m.group(2),
-        "plats": body[0],
-        "stycken": [p for p in body[1:] if not p.startswith("Slut på kapitel")],
+        "titel": plain(m.group(2)),
+        "plats": plain(body[0]),
+        "stycken": [p for p in body[1:] if not plain(p).startswith("Slut på kapitel")],
     })
 
 bok = {
-    "titel": lines[0].lstrip("# "),
+    "titel": plain(lines[0]).lstrip("# "),
     "undertitel": "En Warhammer 40 000-roman",
     "forfattare": "Sebastian",
     "sammanfattning": about[0],
