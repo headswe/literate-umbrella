@@ -367,6 +367,46 @@
    "efter": "Ivar tog ett steg fram. Han ställde sig mellan",
    "bildtext": "Varje lie lyftes.",
    "prompt": "In a dark throne hall lit by cold white light from a skeletal golden overlord's eyes atop a green glass staircase, a blue-armored super-soldier sergeant steps between an old red-robed tech-priest holding a birdcage with a canary and two armored skeletal bodyguards with glowing round shields. All along the staircase twelve scythe blades rise at once. A veteran warrior with a flamer, its blue pilot flame lit, stands behind. In the side niches a seated metal lord lifts its head, green eyes flickering awake. Tense standoff."
+  },
+  {
+   "id": "k9-lien",
+   "efter": "Bladet gick genom eldkastarens pipa",
+   "bildtext": "Lien.",
+   "prompt": "In a dark throne hall at the foot of a green glass staircase, an armored skeletal metal bodyguard with gold collar swings a long scythe whose thin grey-green blade glows green at its core; the blade cuts clean through the barrel of a flamer and the thigh armor of a veteran blue-armored super-soldier, who drops to one knee and draws a bolt pistol with his right hand. Burning promethium lingers on the stairs, other bodyguards stride out of the flames with armor glowing red-hot. Dramatic, brutal, no gore.",
+   "plats": "kapitel",
+   "kapitel": 9,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
+  },
+  {
+   "id": "k9-kupolen",
+   "efter": "Runt alltihop, runt trappan",
+   "bildtext": "Tiden stannade.",
+   "prompt": "Time frozen: inside a vast shimmering dome of distorted air, a whole staircase of scythe-wielding armored skeletal metal bodyguards hangs motionless mid-attack, and a towering golden overlord with cold white eyes is caught halfway risen from his throne like a statue. A blue-armored super-soldier sergeant, still moving, looks around in the frozen scene. Outside the dome, at the foot of the stairs, a tall thin skeletal alien priest in a cloak of floating glass shards raises a staff topped with an hourglass whose contents now flow downward. Eerie, still, golden and green light.",
+   "plats": "kapitel",
+   "kapitel": 9,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
+  },
+  {
+   "id": "k9-hjartat",
+   "efter": "Krypteken gick in i orrerykammaren och kom ut igen",
+   "bildtext": "Orreryns hjärta.",
+   "prompt": "Close-up: a long, thin, needle-fingered skeletal metal hand holds out a fist-sized golden sphere, full of tiny nested rings turning inside a shell of glass-like crystal, ticking like clockwork and glowing softly. A blue armored gauntlet of a super-soldier reaches to take it. Behind, out of focus, a giant golden orrery has gone still in its vault. Intimate, reverent, warm gold light against darkness.",
+   "plats": "kapitel",
+   "kapitel": 9,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
+  },
+  {
+   "id": "k9-farval",
+   "efter": "Ivar vände sig om och gick in i den mörka gången",
+   "bildtext": "Postulat sjunger.",
+   "prompt": "A narrow dark passage leading upward out of a golden-lit hall. A blue-armored super-soldier sergeant walks into the darkness, carrying a wounded veteran brother over his shoulder and a small birdcage with a yellow canary in his free hand; the canary is singing. Behind them, framed in the closing gap of a sliding stone wall, an old red-robed tech-priest with half a human face and four folded mechanical arms stands calmly, watching them go, before a shimmering dome. Melancholic farewell, green glyphs lighting up along the walls.",
+   "plats": "kapitel",
+   "kapitel": 9,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
   }
  ]
 }

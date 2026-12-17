@@ -3,6 +3,7 @@
 //   OPENAI_API_KEY=sk-... npm run bok:bilder -- k1-handen omslag   redo these
 // Azure OpenAI instead: GPT_IMAGE_API=<deployment …/images/generations?api-version=… URL> GPT_IMAGE_KEY=<key>.
 // Settings: OPENAI_IMAGE_MODEL (default gpt-image-1), OPENAI_IMAGE_QUALITY (low|medium|high, default medium).
+// Per picture in bilder.json: storlek (WxH) and kvalitet override the defaults.
 import { readFile, writeFile, mkdir, access } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -48,7 +49,7 @@ async function draw(b, forsok = 1) {
         ...(AZURE ? {} : { model: MODEL }),
         prompt: `${stil}\n\n${b.prompt}`,
         size: b.storlek || '1536x1024',
-        quality: QUALITY,
+        quality: b.kvalitet || QUALITY,
         output_format: 'jpeg',
         output_compression: 82,
         n: 1,

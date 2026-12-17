@@ -8,6 +8,9 @@ import sys
 
 raw = open(sys.argv[1], encoding="utf-8").read()
 doc, _ = json.JSONDecoder().raw_decode(raw)
+# Newer exports wrap the reply as [{"type":"text","text":"<json>"}, ...].
+if isinstance(doc, list):
+    doc = next(json.loads(d["text"]) for d in doc if '"xml"' in d.get("text", ""))
 x = doc["data"]["xml"]
 x = re.sub(r"<paragraph[^>]*heading='(\d)'[^>]*>", lambda m: "\n" + "#" * int(m.group(1)) + " ", x)
 x = re.sub(r"</paragraph>|<paragraph[^>]*>", "\n", x)

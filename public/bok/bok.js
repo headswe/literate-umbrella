@@ -102,6 +102,8 @@ const bildSrc = (b) => `bilder/${b.id}.jpg`;
 
 function bild(b, attrs = {}) {
   const img = el('img', { src: bildSrc(b), alt: b.bildtext, decoding: 'async', ...attrs });
+  // Pictures keep their own shape (older ones are 3:2, newer 16:9).
+  if (b.storlek) img.style.aspectRatio = b.storlek.replace('x', ' / ');
   img.addEventListener('click', () => { if (!nyssDrog) visa(b); });
   return img;
 }
