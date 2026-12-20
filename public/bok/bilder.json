@@ -407,6 +407,46 @@
    "kapitel": 9,
    "storlek": "2048x1152",
    "kvalitet": "high"
+  },
+  {
+   "id": "k10-burarna",
+   "efter": "Alla burarna var tomma.",
+   "bildtext": "Fängelsesalarna.",
+   "prompt": "A long narrow ancient alien prison hall lit by a dim, dirty red glow like embers under ash. Along both walls stand cages of grey-green metal with dense bars, every cage empty and every set of bars bent outward as if something broke out from inside. Scattered metal fragments on the floor. A young blue-armored super-soldier leads a column of red-robed cybernetic soldiers with masked faces, helmet lamp sweeping the cages; behind them a hulking servitor carries a fallen armored warrior over its shoulders. Dread, quarantine glyphs scratched into the walls.",
+   "plats": "kapitel",
+   "kapitel": 10,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
+  },
+  {
+   "id": "k10-revan",
+   "efter": "Revan vidgades.",
+   "bildtext": "De flådda.",
+   "prompt": "Dark fantasy horror, not gory: in a red-lit stone hall a long vertical jagged rift tears open in the air like ripped cloth, spilling deep red light. Out of it crawl on all fours emaciated skeletal metal creatures with very long clawed fingers like sickles, draped in tattered dark leathery hides and rags hooked onto their metal bodies, one wearing a torn red robe on its arm, another with a small brass mask with three round lens holes hanging from a cord around its neck. Their eyes glow dirty red. A ring of red-robed cybernetic soldiers with carbines and two blue-armored super-soldiers brace around a servitor in the foreground.",
+   "plats": "kapitel",
+   "kapitel": 10,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
+  },
+  {
+   "id": "k10-castor",
+   "efter": "Det var inte lätt. Castor var lika stor",
+   "bildtext": "Han stannar inte här.",
+   "prompt": "A young blue-armored super-soldier rises to his feet carrying a fallen battle-brother in battle-scarred blue armor across his shoulders, bolter in one hand, in a red-lit ancient alien prison hall. At his feet a broken skeletal creature with long claws lies still, a small brass mask with three lens holes clattering away across the floor. Around him a ring of red-robed cybernetic soldiers fights off clawed shapes with crackling carbines; a female cyborg commander with a grilled faceplate swings a short staff sparking blue. Heroic, grim, dramatic backlight.",
+   "plats": "kapitel",
+   "kapitel": 10,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
+  },
+  {
+   "id": "k10-vaggen",
+   "efter": "På andra sidan stod Severan",
+   "bildtext": "Bröder, vi går hem.",
+   "prompt": "A wall of black stone dissolves and bends inward as a blue-armored super-soldier sergeant presses a glowing ticking golden clockwork sphere against it; he carries a wounded veteran over his shoulder and a birdcage with a canary hangs from his hand. Through the opening: a vast green-lit hall where a young armored warrior carrying a fallen brother and another with a scanner on his forearm stand inside a small ring of red-robed cybernetic soldiers, facing endless perfect ranks of skeletal metal warriors with raised rifles and glowing green eyes, all heads now turning toward the sergeant. Epic scale, hope against impossible odds.",
+   "plats": "kapitel",
+   "kapitel": 10,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
   }
  ]
 }
