@@ -447,6 +447,46 @@
    "kapitel": 10,
    "storlek": "2048x1152",
    "kvalitet": "high"
+  },
+  {
+   "id": "k11-schaktet",
+   "efter": "Den var byggd av samma levande metall",
+   "bildtext": "Gravens hjärta.",
+   "prompt": "From the edge of a vast round shaft deep underground, a narrow railless bridge spans five hundred meters across the abyss. Far below the bridge hangs a human-sized point of searing white light, white like a star's core, casting no shadows. Around it an enormous spherical cage of rings and bars of dark living metal fills the shaft, the bars pitted and corroded as if by acid; hundreds of small leech-like repair machines crawl along them. At the cage's center a long segmented machine wraps dozens of tentacles around the light like fingers around a candle flame, a shimmering field between them. Tiny figures of blue-armored warriors and red-robed soldiers stand at the shaft's edge. Awe and dread.",
+   "plats": "kapitel",
+   "kapitel": 11,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
+  },
+  {
+   "id": "k11-visionen",
+   "efter": "Han stod i mönstringshallen.",
+   "bildtext": "Det kan bli så.",
+   "prompt": "A dreamlike vision with soft, unreal edges: in a vast hall of dark, dormant ranks of skeletal metal warriors, a blue-armored super-soldier stands whole and unharmed with his helmet off, smiling a quick, slightly too confident smile, holding a plasma gun with dark coils, his hands otherwise empty. Facing him, seen from behind, a blue-armored sergeant with a helmet hanging from his own belt. Faint white light bleeds in at the edges of the scene as if the vision were painted over a burning star. Uncanny, melancholic, beautiful but wrong.",
+   "plats": "kapitel",
+   "kapitel": 11,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
+  },
+  {
+   "id": "k11-bron",
+   "efter": "Han stannade mitt på bron",
+   "bildtext": "Kanske. Men inte i dag.",
+   "prompt": "A lone blue-armored super-soldier sergeant kneels in the middle of a narrow railless bridge over a bottomless shaft, holding a small golden clockwork sphere out over the edge with one hand, his armor glowing like ice in an overwhelming white light rising from below. Far beneath him, inside a gigantic corroded cage of rings, a long tentacled guardian machine lifts its narrow head; its single green eye glows steady, pulsing in rhythm with the sphere. Shockwaves of pale light ripple through the air. Epic, solitary, defiant.",
+   "plats": "kapitel",
+   "kapitel": 11,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
+  },
+  {
+   "id": "k11-vantan",
+   "efter": "På andra sidan bron väntade de på honom.",
+   "bildtext": "Fem bröder, en av dem fallen.",
+   "prompt": "At the far end of a bridge, in the mouth of a tunnel leading upward, a small battered group waits: a young blue-armored warrior, a warrior with a scanner on his forearm holding a small birdcage with a softly singing yellow canary, a veteran sitting against the wall with an injured leg stretched out, a female cyborg commander with a grilled faceplate and a dozen still red-robed soldiers. On the floor between them lies a fallen blue-armored warrior with his arms crossed over his chest. Behind, the white glow of the shaft is fading. Quiet, solemn, exhausted.",
+   "plats": "kapitel",
+   "kapitel": 11,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
   }
  ]
 }

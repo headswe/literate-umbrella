@@ -40,6 +40,29 @@ def split(s):
     return a.strip(), b.strip()
 
 
+if "## Om romanen" not in lines:
+    # A partial read (e.g. a sinceRev delta with only new chapters): add its chapters to the
+    # existing bok.json and keep everything else as it is.
+    with open("public/bok/bok.json", encoding="utf-8") as f:
+        bok = json.load(f)
+    nya = {}
+    for l in lines:
+        m = re.match(r"## Kapitel (\d+): (.+)", l)
+        if m:
+            body = section(l)
+            nya[int(m.group(1))] = {
+                "nummer": int(m.group(1)),
+                "titel": plain(m.group(2)),
+                "plats": plain(body[0]),
+                "stycken": [p for p in body[1:] if not plain(p).startswith("Slut på kapitel")],
+            }
+    bok["kapitel"] = sorted([k for k in bok["kapitel"] if k["nummer"] not in nya] + list(nya.values()),
+                            key=lambda k: k["nummer"])
+    with open("public/bok/bok.json", "w", encoding="utf-8") as f:
+        json.dump(bok, f, ensure_ascii=False, indent=1)
+    print(f"la till kapitel {sorted(nya)}:", [len(k["stycken"]) for k in bok["kapitel"]])
+    sys.exit()
+
 about = section("## Om romanen")
 hp, kp = about.index("Huvudpersoner"), about.index("Kapitelplan")
 personer = [dict(zip(("namn", "om"), split(l))) for l in about[hp + 1:kp]]
