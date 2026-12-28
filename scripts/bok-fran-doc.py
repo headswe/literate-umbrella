@@ -54,7 +54,7 @@ if "## Om romanen" not in lines:
                 "nummer": int(m.group(1)),
                 "titel": plain(m.group(2)),
                 "plats": plain(body[0]),
-                "stycken": [p for p in body[1:] if not plain(p).startswith("Slut på kapitel")],
+                "stycken": [p for p in body[1:] if not plain(p).startswith("Slut på kapitel") and plain(p) != "Slut."],
             }
     bok["kapitel"] = sorted([k for k in bok["kapitel"] if k["nummer"] not in nya] + list(nya.values()),
                             key=lambda k: k["nummer"])
@@ -78,7 +78,7 @@ for l in lines:
         "nummer": int(m.group(1)),
         "titel": plain(m.group(2)),
         "plats": plain(body[0]),
-        "stycken": [p for p in body[1:] if not plain(p).startswith("Slut på kapitel")],
+        "stycken": [p for p in body[1:] if not plain(p).startswith("Slut på kapitel") and plain(p) != "Slut."],
     })
 
 bok = {

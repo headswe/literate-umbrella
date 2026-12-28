@@ -2,6 +2,7 @@
 //   OPENAI_API_KEY=sk-... npm run bok:bilder            only pictures that are missing
 //   OPENAI_API_KEY=sk-... npm run bok:bilder -- k1-handen omslag   redo these
 // Azure OpenAI instead: GPT_IMAGE_API=<deployment …/images/generations?api-version=… URL> GPT_IMAGE_KEY=<key>.
+// GPT_IMAGE_API_2 + GPT_IMAGE_KEY_2 (a newer deployment) are used first when they are set.
 // Settings: OPENAI_IMAGE_MODEL (default gpt-image-1), OPENAI_IMAGE_QUALITY (low|medium|high, default medium).
 // Per picture in bilder.json: storlek (WxH) and kvalitet override the defaults.
 import { readFile, writeFile, mkdir, access } from 'node:fs/promises';
@@ -10,8 +11,9 @@ import { fileURLToPath } from 'node:url';
 
 const DIR = fileURLToPath(new URL('../public/bok/', import.meta.url));
 const OUT = join(DIR, 'bilder');
-const AZURE = process.env.GPT_IMAGE_API;
-const KEY = AZURE ? process.env.GPT_IMAGE_KEY : process.env.OPENAI_API_KEY;
+const NY = process.env.GPT_IMAGE_API_2 && process.env.GPT_IMAGE_KEY_2;
+const AZURE = NY ? process.env.GPT_IMAGE_API_2 : process.env.GPT_IMAGE_API;
+const KEY = NY ? process.env.GPT_IMAGE_KEY_2 : AZURE ? process.env.GPT_IMAGE_KEY : process.env.OPENAI_API_KEY;
 const URL_ = AZURE || 'https://api.openai.com/v1/images/generations';
 const MODEL = process.env.OPENAI_IMAGE_MODEL || 'gpt-image-1';
 const QUALITY = process.env.OPENAI_IMAGE_QUALITY || 'medium';

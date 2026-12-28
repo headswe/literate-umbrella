@@ -32,6 +32,8 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GPT_IMAGE_API: ${{ secrets.GPT_IMAGE_API }}
           GPT_IMAGE_KEY: ${{ secrets.GPT_IMAGE_KEY }}
+          GPT_IMAGE_API_2: ${{ secrets.GPT_IMAGE_API_2 }}
+          GPT_IMAGE_KEY_2: ${{ secrets.GPT_IMAGE_KEY_2 }}
           OPENAI_IMAGE_QUALITY: ${{ inputs.kvalitet }}
           BILDER: ${{ inputs.bilder }}
         run: node scripts/book-images.mjs $BILDER

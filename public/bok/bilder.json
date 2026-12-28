@@ -487,6 +487,56 @@
    "kapitel": 11,
    "storlek": "2048x1152",
    "kvalitet": "high"
+  },
+  {
+   "id": "k12-oknen",
+   "efter": "Ovanifrån hade de sett nätet",
+   "bildtext": "Öknen lyser.",
+   "prompt": "Night on a dead world of rippled black glass under sparse cold stars. A small battered group of blue-armored super-soldiers and red-robed cyborg soldiers climbs out of a crack in the glass. The whole desert glows from within: straight angular lines of green light run through the glass like a circuit board, and beneath translucent patches the shadows of people frozen with arms reaching upward. Far to the south a pillar of green light rises from a crater into the sky, ringed by tall crescent-shaped alien pylons whose glowing tips sweep slowly across the heavens, searching.",
+   "plats": "kapitel",
+   "kapitel": 12,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
+  },
+  {
+   "id": "k12-kvartus",
+   "efter": "Elva sekunder. Ivar räknade dem.",
+   "bildtext": "Kvartus.",
+   "prompt": "High above a glowing green-lined glass desert at night, a tiny flying cybernetic skull with small thrusters, a servo-skull, dodges in a wide spiral as a beam of green energy lances up from a tall crescent-shaped alien pylon. Moments later a streak of white fire falls from orbit toward the pylon, an orbital bombardment shell. On a glass ridge in the foreground a female cyborg commander in red robes with a grilled faceplate stands motionless, her antenna pointed at the pylon, beside a blue-armored sergeant looking up. Tense, cinematic, vast scale.",
+   "plats": "kapitel",
+   "kapitel": 12,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
+  },
+  {
+   "id": "k12-kessik",
+   "efter": "Kessik-9 stod kvar på sin höjd.",
+   "bildtext": "Marshal Kessik-9.",
+   "prompt": "Seen from the open rear ramp of a blue gunship on black glass: a lone female cyborg commander in red robes with a grilled faceplate stands on a small rise, radium carbine in one hand, antenna pointed at a distant ring of crescent pylons, calmly calling coordinates. A green flood of thousands of skeletal metal warriors with glowing green eyes flows around her on both sides; some have stopped to turn toward her. Far behind them a tall golden crowned overlord with a staff of light. A blue-armored sergeant with a birdcage looks back from the ramp. Heroic sacrifice, quiet dignity.",
+   "plats": "kapitel",
+   "kapitel": 12,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
+  },
+  {
+   "id": "k12-uppstigning",
+   "efter": "Två granater släpptes från",
+   "bildtext": "Uppstigning.",
+   "prompt": "A blue armored gunship climbs steeply through a narrow corridor of dark sky between smoking craters where alien pylons were destroyed, rising through thin atmosphere toward the stars. Below, a dead planet glows green from pole to pole, its glass deserts laced with lines of light, a ring of remaining crescent pylons firing green beams that miss. In orbit above, the silhouette of a gothic blue attack cruiser. Epic, triumphant yet bittersweet.",
+   "plats": "kapitel",
+   "kapitel": 12,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
+  },
+  {
+   "id": "k12-kapellet",
+   "efter": "Bredvid honom, på golvet framför statyn",
+   "bildtext": "Som en fågel sjunger när allt är som det ska.",
+   "prompt": "A quiet candlelit chapel aboard a gothic starship. A blue-armored super-soldier sergeant kneels before a great statue of a patient, noble armored primarch, his helmet resting by his right knee, a scorched and cracked purity seal of wax and parchment on his breastplate, his hand over it. On the floor beside him stands a brass birdcage with a small yellow canary eating sunflower seeds, head tilted, beginning to sing. A closed book rests in a niche. Warm, peaceful, reverent, the end of a long story.",
+   "plats": "kapitel",
+   "kapitel": 12,
+   "storlek": "2048x1152",
+   "kvalitet": "high"
   }
  ]
 }
